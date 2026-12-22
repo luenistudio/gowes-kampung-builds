@@ -15,9 +15,11 @@ Current version: **0.5.0**. This link always gives the newest build.
    your progress is kept.
 
 ## What to test (0.5.0)
-- New look: real kampung houses with tiled roofs, verandas and windows, a
-  ruko shop row, a warung and a Javanese mosque. Tell us how smooth it runs on
-  your phone.
+- New bikes: detailed tyres, spoked wheels, chain, mudguards, rack, lamp and
+  saddles, and a better-looking rider. Open **Garasi** and try different frames,
+  bars, rims and saddles: each one looks different now.
+- Tell us how smooth it runs on your phone, especially online with other riders.
+- Since 0.4.0: real kampung houses, a ruko shop row, a warung and a mosque.
 
 ### Also
 - Press **MAIN**, then open the phone (**HP**): your coins and parts should be there.

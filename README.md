@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.6.0**. This link always gives the newest build.
+Current version: **0.7.0**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -14,12 +14,14 @@ Current version: **0.6.0**. This link always gives the newest build.
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
 
-## What to test (0.6.0)
-- New: rider outfits. Open **Garasi**, then **Gaya Pesepeda**: hats (peci, caping,
-  blangkon, helmet), batik shirts, baju koko, jerseys, hoodies, shorts, sarong,
-  shoes and accessories. Online, other riders should see your outfit.
-- Villagers on the road now wear caping, peci and sarong too.
-- Since 0.5.0: detailed bikes. Since 0.4.0: real kampung houses.
+## What to test (0.7.0)
+- New phone controls. Steer by sliding your left thumb anywhere in the lower
+  left: slide a little for a gentle turn, further for a sharp one. Buttons
+  shrink and buzz when pressed, and you can slide from GOWES to REM.
+- In **Pengaturan**: button size (Kecil / Sedang / Besar) and swapping sides
+  for left-handed play. Vibration now works on phones.
+- Tell us: is steering too sensitive or too slow? Are the buttons in the right place?
+- Since 0.6.0: rider outfits (Garasi > Gaya Pesepeda). Since 0.5.0: detailed bikes.
 
 ### Also
 - Press **MAIN**, then open the phone (**HP**): your coins and parts should be there.

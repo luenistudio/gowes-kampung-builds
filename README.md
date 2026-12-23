@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.9.2**. This link always gives the newest build.
+Current version: **0.9.3**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,11 @@ Current version: **0.9.2**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (0.9.3)
+- The bike now uses real recordings: chain when pedalling, freewheel
+  clicks when coasting, tyres, the bell (kring-kring), brake skid, crash and
+  landing. Do they match what the bike is doing? Anything too loud or quiet?
 
 ## What to test (0.9.2)
 - Daytime sounds are now real recordings from a Javanese village: birds by

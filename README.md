@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.9.8**. This link always gives the newest build.
+Current version: **0.9.9**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,14 @@ Current version: **0.9.8**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (0.9.9)
+- Riders look more lifelike: shaped arms and legs, hands gripping the
+  bars, feet with toes, a waist and chest. Does pedalling and steering
+  still look natural? Any odd gaps at the knees, elbows or hips?
+- New bike in the garage: Onthel Tua (2,500 coins), an old weathered
+  roadster with a wooden rack. Buy it and try a few paint colours.
+- Old tyres and a tyre pump at the bengkel.
 
 ## What to test (0.9.8)
 - Real photo-scanned props: tropical plants and aloe pots by the houses,

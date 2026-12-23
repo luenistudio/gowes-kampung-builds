@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.7.0**. This link always gives the newest build.
+Current version: **0.8.0**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -14,14 +14,15 @@ Current version: **0.7.0**. This link always gives the newest build.
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
 
-## What to test (0.7.0)
-- New phone controls. Steer by sliding your left thumb anywhere in the lower
-  left: slide a little for a gentle turn, further for a sharp one. Buttons
-  shrink and buzz when pressed, and you can slide from GOWES to REM.
-- In **Pengaturan**: button size (Kecil / Sedang / Besar) and swapping sides
-  for left-handed play. Vibration now works on phones.
-- Tell us: is steering too sensitive or too slow? Are the buttons in the right place?
-- Since 0.6.0: rider outfits (Garasi > Gaya Pesepeda). Since 0.5.0: detailed bikes.
+## What to test (0.8.0)
+- Day and night: ride for a few minutes and watch the sky go from morning to
+  sunset to night, with street lamps and house windows lighting up. (Turn it
+  off in **Pengaturan** with "Siang dan malam berganti".)
+- Graphics: **Pengaturan > Grafis** is "Otomatis" by default and lowers the
+  quality by itself if your phone struggles. Tell us your phone model and
+  which level it picked (shown next to "Grafis"). "Hemat baterai" caps at 30 FPS.
+- New title screen with a quick **Main Online** button.
+- Since 0.7.0: thumb steering and button settings. Since 0.6.0: rider outfits.
 
 ### Also
 - Press **MAIN**, then open the phone (**HP**): your coins and parts should be there.

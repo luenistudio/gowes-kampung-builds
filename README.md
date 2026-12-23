@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **1.0.0**. This link always gives the newest build.
+Current version: **1.0.1**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,16 @@ Current version: **1.0.0**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.1)
+
+Tester feedback from 1.0.0:
+
+- **Left controller is a joystick:** push up to ride (MAJU), down to brake and roll backwards (MUNDUR), sideways to steer.
+- **Camera is closer** to the rider.
+- **Zoom:** pinch, or the + / − buttons under Garasi/HP. **Look around:** drag one finger on an empty part of the screen; the view swings back when you let go.
+- **Sawah:** the paddy water is muddy brown and the pematang (dikes) are raised and grassy. Ride into the wet paddy and you fall in, then start again on the path.
+- **People are solid:** you can't ride through them. Hit someone fast and they may fall over; otherwise they turn round and tell you off. Then they carry on.
 
 ## What to test (1.0.0)
 

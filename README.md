@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.9.1**. This link always gives the newest build.
+Current version: **0.9.2**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,11 @@ Current version: **0.9.1**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (0.9.2)
+- Daytime sounds are now real recordings from a Javanese village: birds by
+  the rice fields, and roosters crowing in the morning (most at dawn).
+  Do they sound natural? Are the roosters too often, or too loud?
 
 ## What to test (0.9.1)
 - Night sounds are now real recordings from Indonesian rice fields: ride to

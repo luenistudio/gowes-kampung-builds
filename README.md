@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.9.7**. This link always gives the newest build.
+Current version: **0.9.8**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,15 @@ Current version: **0.9.7**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (0.9.8)
+- Real photo-scanned props: tropical plants and aloe pots by the houses,
+  plastic chairs, drink crates and jerrycans at the warungs, barrels and
+  crates at the bengkel, benches at the lapangan. Do they look right? Is
+  the game still smooth riding through the kampung?
+- More real daytime sounds: motorbikes passing now and then, hens, a goat,
+  children playing far off in the kampung, wind in the palms at the beach.
+  Do any of them get annoying or too loud?
 
 ## What to test (0.9.7)
 - The village now uses real photo textures: plaster walls, clay roof

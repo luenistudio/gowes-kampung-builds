@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.9.3**. This link always gives the newest build.
+Current version: **0.9.4**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,13 @@ Current version: **0.9.3**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (0.9.4)
+- Game sounds are now real recordings: button clicks, coins, the till when
+  you buy, a small gong when a mission is done, a referee's whistle for the
+  race countdown and start, a cheering crowd when you win and an "aww" when
+  you lose, and panting when you run out of stamina. Any that feel wrong or
+  get annoying?
 
 ## What to test (0.9.3)
 - The bike now uses real recordings: chain when pedalling, freewheel

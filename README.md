@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **0.9.9**. This link always gives the newest build.
+Current version: **1.0.0**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,29 @@ Current version: **0.9.9**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.0)
+
+- **Pause:** the new II button, Esc/P on a keyboard, and the phone's Back
+  button pause and resume. Switching to another app or taking a call pauses
+  too. Back closes menus first and only quits from the title screen.
+  (Online races can't be paused.)
+- **Villagers** with real motion capture: people waiting at the KDMP, sitting
+  at the warungs, chatting under the gapura, a kid waving, people walking
+  the lanes, and spectators cheering at the lapangan.
+- **INDOMURAH and ALFAMURAH** minimarkets side by side on the main road, with
+  a tukang parkir. At night they light up.
+- **Ojol:** a pangkalan next to the minimarkets, and ojol scooters riding the
+  main road.
+- **Kampung life:** pos kamling with men playing gaple, Mang Udin's
+  vegetable cart with ibu-ibu, laundry in backyards, chickens, and kids
+  flying kites over the sawah.
+- **Scenery:** real-looking rice paddies, smoother hills and a volcano,
+  mango/coconut/banana trees, Indonesian village streets (aspal, cor,
+  tanah, drains and PLN poles), the KDMP koperasi, painted clouds, and
+  puddles that look like water.
+- Check that the game still runs smoothly on your phone with all the new
+  people and buildings.
 
 ## What to test (0.9.9)
 - Riders look more lifelike: shaped arms and legs, hands gripping the

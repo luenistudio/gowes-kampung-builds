@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **1.0.2**. This link always gives the newest build.
+Current version: **1.0.3**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,13 @@ Current version: **1.0.2**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.3)
+
+- **Ojol horn fixed:** in 1.0.2 the "tin-tin" was silent. Stand in an ojol's lane on the main road and listen.
+- **Minimap:** small map under the coin box. You're the arrow, other online riders are blue dots, coins are gold dots. Tap it to open Peta.
+- **House fronts are solid:** you can't ride through a house's teras or the masjid's front pillars any more.
+- **Chickens:** ride past them; they run and flap away with a squawk, then wander back.
 
 ## What to test (1.0.2)
 

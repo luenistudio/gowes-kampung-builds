@@ -3,9 +3,12 @@
 Ride a bicycle around an Indonesian village, alone or online with friends.
 
 ## Download (Android)
-**[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
+**[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)** (51 MB, for almost every phone)
 
-Current version: **1.0.4**. This link always gives the newest build.
+Old phone? If Android says **"App not installed"** or **"not compatible"**, use the
+**[32-bit version](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung-32bit.apk)** (54 MB) instead.
+
+Current version: **1.0.5**. These links always give the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +16,18 @@ Current version: **1.0.4**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.5)
+
+- **Smaller download:** 51 MB instead of 89 MB. Install it over 1.0.4: your progress is kept.
+- **GAYA combos:** chain wheelies, jumps, coins and close passes (ride close past an ojol or a cyclist at speed) for a multiplier up to x5. Don't fall, or the chain is lost.
+- **Village events:** every minute or two: catch a runaway kite, race a kid 150 m on the main road, or deliver something for a neighbour. Tap **Ayo!** to join.
+- **Kartu gambar:** 15 glowing cards hidden at the ends of the village. Find sets of five for bonus coins (HP, Koleksi).
+- **Prestasi:** 20 achievements with coin rewards (HP).
+- **Jajan:** stop at the warung, sayur cart, kopdes or a minimarket and tap **Jajan**: es teh, kopi, gorengan, nasi kucing, jamu each help for a while.
+- **Weather:** rain from level 3 (slippery roads, deliveries +30%), morning fog from level 5 (deliveries +20%).
+- **Look:** mountains keep their shape at dusk and at night; stars and a moon at night.
+- **Please tell us:** does the game stay smooth in the rain on your phone?
 
 ## What to test (1.0.4)
 

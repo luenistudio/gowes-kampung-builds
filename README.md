@@ -8,7 +8,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 Old phone? If Android says **"App not installed"** or **"not compatible"**, use the
 **[32-bit version](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung-32bit.apk)** (54 MB) instead.
 
-Current version: **1.0.5**. These links always give the newest build.
+Current version: **1.0.6**. These links always give the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -16,6 +16,17 @@ Current version: **1.0.5**. These links always give the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.6)
+
+- **New player tutorial:** a first errand (buy es teh at the warung, take it to Mbah) and hints about what unlocks next.
+- **Village stories:** 5 short quests from levels 2-6 (lost goat, arisan, kite, grandchild, night watch), plus carrying passengers on the back rack (bonceng) from level 2.
+- **The rider reacts:** waves when greeting, wipes off rain, laughs after a fall.
+- **Bike decorations** (Garasi > Hiasan): stickers, bells, horn, flag, basket, night lamp, spoke beads.
+- **Photo mode** (HP > Mode Foto): poses, time of day, saves to the gallery (Pictures/GowesKampung).
+- **Seasonal events:** New Year fireworks, 17 Agustus bunting and slow race, Ramadan and Lebaran lanterns.
+- **Level 8: Jalan Bukit:** ride up the hill road to the hilltop market (hard climb, fast descent) and try the Tanjakan Bukit time trial.
+- **Online:** race a friend's best time-trial run as a ghost ("Lawan" in the time-trial list); crews ride towards a weekly km target together.
 
 ## What to test (1.0.5)
 

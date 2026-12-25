@@ -5,7 +5,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 ## Download (Android)
 **[Download gowes-kampung.apk](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung.apk)**
 
-Current version: **1.0.3**. This link always gives the newest build.
+Current version: **1.0.4**. This link always gives the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -13,6 +13,14 @@ Current version: **1.0.3**. This link always gives the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.4)
+
+- **Kerja (jobs):** tap **Kerja** in the top bar. Take a delivery, fetch the goods at the shop (yellow light beam and arrow), then bring them to the customer (green) before the timer runs out. Eggs and iced tea break if you fall, rice and gallons make the bike slower, fresh fish has less time. Fast deliveries pay extra.
+- **Time trials:** in the same list. Ride through the orange rings as fast as you can for 1-3 stars. Your best run comes back as a see-through ghost, and each ring shows if you're ahead (green) or behind (red).
+- **Levels:** XP from everything you do; **Lv** shows next to your coins. Levelling up pays coins, gives a title, and opens the 300/400 m races, the later routes, harder jobs and the dearest garage parts.
+- **Daily reward and weekly challenge:** in the HP. The HP button shows **HP !** when something is waiting to be claimed. Come back tomorrow to keep your streak.
+- **Sawah path corner:** where the two farm paths meet there's now a wider dry corner, so you can turn without falling in.
 
 ## What to test (1.0.3)
 

@@ -8,7 +8,7 @@ Ride a bicycle around an Indonesian village, alone or online with friends.
 Old phone? If Android says **"App not installed"** or **"not compatible"**, use the
 **[32-bit version](https://github.com/luenistudio/gowes-kampung-builds/raw/main/gowes-kampung-32bit.apk)** (54 MB) instead.
 
-Current version: **1.0.6**. These links always give the newest build.
+Current version: **1.0.7**. These links always give the newest build.
 
 ## How to install
 1. Open the link above on your Android phone and download the file.
@@ -16,6 +16,17 @@ Current version: **1.0.6**. These links always give the newest build.
    ("Install unknown apps").
 3. Tap **Install**. To update later, install the new file over the old one:
    your progress is kept.
+
+## What to test (1.0.7)
+
+Optional rewarded ads. These are **test ads**: they show "Test Ad", are safe to tap, and pay nobody. Please check:
+
+- **Out of stamina:** ride until the stamina bar is empty (red). A purple "Isi tenaga (tonton iklan)" button appears for about 8 seconds. Watch the ad to the end: stamina is full and doesn't drain for 45 s.
+- **Won race:** after beating the computer in a drag race, "Tonton iklan: +N koin" pays the prize again. After a time trial it gives +150 coins.
+- Close an ad early: no reward, and a message says so.
+- Ads never start by themselves, and never appear during the tutorial, a race or a delivery.
+- After the tutorial, a consent form may appear once (mostly in Europe; in Indonesia usually not at all).
+- Tell us if the game freezes, has no sound after an ad, or an ad button does nothing.
 
 ## What to test (1.0.6)
 
